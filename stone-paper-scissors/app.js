@@ -60,4 +60,4 @@ choices.forEach((choice) => {
     const userChoice = choice.getAttribute("id");
     playGame(userChoice);
   });
-});
+});const number = ;
